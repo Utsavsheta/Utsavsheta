@@ -118,12 +118,9 @@ I’m a passionate Fullstack Developer who loves bringing ideas to life with cle
 ## 📈 GitHub Stats & Trophies
 
 <p align="center">
-  <!-- Vibrant gradient theme for github-readme-stats: "gradient" -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Utsavsheta&show_icons=true&count_private=true&hide=stars&theme=gradient" alt="Utsavsheta's Stats" height="150"/>
-  <!-- Animated gradient for streak stats: "gradient" theme -->
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Utsavsheta&theme=gradient&date_format=M%20j%5B%2C%20Y%5D" alt="Utsavsheta's Streak" height="150"/>
-  <!-- Gradient theme for trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=Utsavsheta&theme=gradient&row=1&column=5" alt="GitHub Trophies" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Utsavsheta&show_icons=true&count_private=true&hide=stars&theme=gradient&cache_seconds=60" alt="Utsavsheta's Stats" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Utsavsheta&theme=gradient&date_format=M%20j%5B%2C%20Y%5D&cache_seconds=60" alt="Utsavsheta's Streak" height="150"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Utsavsheta&theme=gradient&row=1&column=5&cache_seconds=60" alt="GitHub Trophies" height="150" />
 </p>
 
 ---
